@@ -760,6 +760,7 @@ Matthew Burgos
 - [Harsha0603](https://github.com/harsha0603)
 - Javier Borja
 - Regina Niu
+- Sumedha Ghosh
 - [Davide Franchi](https://github.com/DAVIDE004)
 - [Zubair Hassan](https://github.com/zubairhassan652)
 - Jeffrey Cole
